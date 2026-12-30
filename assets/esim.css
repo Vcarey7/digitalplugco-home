@@ -1,0 +1,27 @@
+.esim-hero { padding: 64px 0 68px; }
+.esim-hero h1 { max-width: 18ch; }
+.esim-section { padding: 64px 0; }
+.esim-layout { display: grid; grid-template-columns: .75fr 1.6fr; gap: 40px; align-items: start; }
+.esim-intro h2, .thanks h2 { font-family: var(--serif); font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.2; margin: 0 0 16px; }
+.esim-intro p { color: var(--muted); }
+.esim-panel { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); min-width: 0; }
+.esim-panel fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.esim-panel legend, .field > label { font-weight: 700; }
+.required { font-weight: 400; color: var(--muted); font-size: .9rem; }
+.destinations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.destination { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; cursor: pointer; line-height: 1.3; font-size: .96rem; background: #fff; }
+.destination:has(input:checked) { border-color: var(--pine-2); background: var(--bg-alt); }
+.destination input { width: 18px; height: 18px; margin: 0; flex: none; accent-color: var(--pine-2); }
+.destination-other { grid-column: 1 / -1; }
+.field { margin-top: 24px; }
+.field input, .field select { display: block; width: 100%; margin-top: 6px; padding: 12px; border: 1px solid #a9a89c; border-radius: 8px; font: inherit; color: var(--ink); background: #fff; }
+.hint { color: var(--muted); font-size: .9rem; margin: 8px 0 18px; }
+.form-error { color: #9d221b; font-weight: 600; }
+button.btn { font-family: inherit; font-size: 1rem; cursor: pointer; width: 100%; }
+button.btn:disabled { opacity: .65; cursor: wait; }
+.honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.esim-footer-nav { justify-content: flex-start; margin-bottom: 24px; }
+.nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+[hidden] { display: none !important; }
+@media (max-width: 860px) { .esim-layout { grid-template-columns: 1fr; gap: 12px; } }
+@media (max-width: 520px) { .esim-section { padding: 40px 0; } .esim-panel { padding: 20px 16px; } .destinations { grid-template-columns: 1fr; } }
